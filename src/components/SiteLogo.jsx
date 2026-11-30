@@ -12,12 +12,12 @@ export default function SiteLogo({
       href="/"
       onClick={onClick}
       className={`flex min-w-0 items-center gap-3 ${className}`}
-      aria-label="Aliwvide homepage"
+      aria-label="Tour N Travel homepage"
     >
       <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-white shadow-md shadow-slate-950/20 ring-1 ring-white/50 sm:h-12 sm:w-12">
         <Image
           src="/brand/aliwvide-icon-512.png"
-          alt="Aliwvide logo icon"
+          alt="Tour N Travel logo icon"
           width={48}
           height={48}
           priority
@@ -32,7 +32,7 @@ export default function SiteLogo({
               dark ? "text-slate-950" : "text-white"
             }`}
           >
-            Aliwvide
+            Tour N Travel
           </span>
           <span
             className={`hidden text-xs font-semibold sm:block ${
