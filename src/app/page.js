@@ -7,11 +7,11 @@ import siteContent from "@/data/site-content.json";
 import { getHomepageAppIcon } from "@/data/homepage-app-icons";
 
 export const metadata = {
-  title: "Aliwvide | Travel Apps, Travel Tools, Travel Shop & Guides",
+  title: "Tour N Travel | Travel Apps, Travel Tools, Travel Shop & Guides",
   description:
-    "Discover travel apps by country, free travel tools, curated travel products and practical travel guides on Aliwvide. Plan smarter with local app recommendations, useful tools and travel essentials.",
+    "Discover travel apps by country, free travel tools, curated travel products and practical travel guides on Tour N Travel. Plan smarter with local app recommendations, useful tools and travel essentials.",
   keywords: [
-    "Aliwvide",
+    "Tour N Travel",
     "travel apps by country",
     "best travel apps worldwide",
     "travel tools",
@@ -30,26 +30,26 @@ export const metadata = {
   ],
   alternates: { canonical: siteConfig.url },
   openGraph: {
-    title: "Aliwvide | Travel Apps, Tools, Shop & Guides",
+    title: "Tour N Travel | Travel Apps, Tools, Shop & Guides",
     description:
       "Explore travel apps by country, free travel tools, curated travel products and practical guides for smarter trips.",
     url: siteConfig.url,
-    siteName: "Aliwvide",
+    siteName: "Tour N Travel",
     type: "website",
     images: [
       {
         url: "/brand/aliwvide-og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Aliwvide travel apps, tools, shop and guides"
+        alt: "Tour N Travel travel apps, tools, shop and guides"
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aliwvide | Travel Apps, Tools, Shop & Guides",
+    title: "Tour N Travel | Travel Apps, Tools, Shop & Guides",
     description:
-      "Travel apps by country, free tools, travel products and practical guides from Aliwvide.",
+      "Travel apps by country, free tools, travel products and practical guides from Tour N Travel.",
     images: ["/brand/aliwvide-og-image.jpg"]
   }
 };
@@ -152,21 +152,21 @@ const ecosystemCards = [
   {
     eyebrow: "Travel Tools",
     title: "Free tools for travellers",
-    description: "Open the Tasbih Counter, Daily Dhikr and Dua Counter directly from Aliwvide Travel Tools.",
+    description: "Open the Tasbih Counter, Daily Dhikr and Dua Counter directly from Tour N Travel Travel Tools.",
     href: "/tools",
     cta: "Open travel tools →"
   },
   {
-    eyebrow: "Aliwvide Shop",
+    eyebrow: "Tour N Travel Shop",
     title: "Curated travel essentials",
-    description: "Browse luggage, organizers, gadgets, comfort items and other practical travel products in the Aliwvide Shop.",
+    description: "Browse luggage, organizers, gadgets, comfort items and other practical travel products in the Tour N Travel Shop.",
     href: "/shop",
     cta: "Visit the shop →"
   },
   {
     eyebrow: "Travel Guides",
     title: "Helpful articles and ideas",
-    description: "Read practical travel articles, product guides and destination-focused content from the Aliwvide blog.",
+    description: "Read practical travel articles, product guides and destination-focused content from the Tour N Travel blog.",
     href: "/blog",
     cta: "Read travel guides →"
   }
@@ -197,20 +197,20 @@ export default function Home() {
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Aliwvide",
+    name: "Tour N Travel",
     url: siteConfig.url,
     description:
-      "Aliwvide helps travellers discover local travel apps by country, free travel tools, curated travel products and practical travel guides.",
+      "Tour N Travel helps travellers discover local travel apps by country, free travel tools, curated travel products and practical travel guides.",
     publisher: {
       "@type": "Organization",
-      name: "Aliwvide",
+      name: "Tour N Travel",
       url: siteConfig.url
     },
     hasPart: [
       { "@type": "CollectionPage", name: "Travel Apps by Country", url: `${siteConfig.url}/explore` },
-      { "@type": "CollectionPage", name: "Aliwvide Travel Tools", url: `${siteConfig.url}/tools` },
-      { "@type": "CollectionPage", name: "Aliwvide Shop", url: `${siteConfig.url}/shop` },
-      { "@type": "Blog", name: "Aliwvide Travel Guides", url: `${siteConfig.url}/blog` }
+      { "@type": "CollectionPage", name: "Tour N Travel Travel Tools", url: `${siteConfig.url}/tools` },
+      { "@type": "CollectionPage", name: "Tour N Travel Shop", url: `${siteConfig.url}/shop` },
+      { "@type": "Blog", name: "Tour N Travel Travel Guides", url: `${siteConfig.url}/blog` }
     ]
   };
 
@@ -238,7 +238,7 @@ export default function Home() {
                 Travel Apps • Travel Tools • Travel Shop • Travel Guides
               </p>
               <h1 className="text-5xl font-black leading-[.94] tracking-[-0.06em] sm:text-6xl md:text-8xl">
-                Plan smarter with <span className="bg-gradient-to-r from-sky-300 to-violet-400 bg-clip-text text-transparent">Aliwvide</span>
+                Plan smarter with <span className="bg-gradient-to-r from-sky-300 to-violet-400 bg-clip-text text-transparent">Tour N Travel</span>
               </h1>
               <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-200 md:text-xl">
                 Discover local travel apps by country, free travel tools, curated travel products and practical guides for every stage of your journey.
@@ -288,7 +288,7 @@ export default function Home() {
               <p className="text-sm font-black uppercase tracking-[0.2em] text-emerald-600">Everything in one travel hub</p>
               <h2 className="mt-4 text-4xl font-black tracking-[-0.04em] md:text-5xl">More than a travel app directory</h2>
               <p className="mt-5 leading-8 text-slate-600">
-                Aliwvide brings together travel app discovery, free travel-friendly tools, curated travel shopping and practical guides so travellers can prepare before and during a trip.
+                Tour N Travel brings together travel app discovery, free travel-friendly tools, curated travel shopping and practical guides so travellers can prepare before and during a trip.
               </p>
             </div>
 
@@ -370,9 +370,9 @@ export default function Home() {
           <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-2">
             <div className="rounded-[2.5rem] bg-slate-950 p-8 text-white md:p-10">
               <p className="font-black uppercase tracking-[.2em] text-sky-300">Tourist friendly</p>
-              <h2 className="mt-4 text-4xl font-black">Why travellers use Aliwvide</h2>
+              <h2 className="mt-4 text-4xl font-black">Why travellers use Tour N Travel</h2>
               <p className="mt-5 leading-8 text-slate-300">
-                Travellers often struggle to know which local apps work in a new country. Aliwvide groups apps into useful categories like taxi, train, metro, maps, food, grocery, shopping and hotel booking, while also providing travel tools, product discovery and guides.
+                Travellers often struggle to know which local apps work in a new country. Tour N Travel groups apps into useful categories like taxi, train, metro, maps, food, grocery, shopping and hotel booking, while also providing travel tools, product discovery and guides.
               </p>
             </div>
             <div className="rounded-[2.5rem] bg-slate-100 p-8 md:p-10">
@@ -388,7 +388,7 @@ export default function Home() {
         <section className="bg-white px-6 py-16">
           <div className="mx-auto max-w-7xl rounded-[2rem] border border-slate-200 bg-slate-50 p-7 md:p-10">
             <p className="text-sm font-black uppercase tracking-[0.2em] text-emerald-600">Popular country guides</p>
-            <h2 className="mt-3 text-3xl font-black tracking-[-0.04em] text-slate-950">Start with popular Aliwvide travel resources</h2>
+            <h2 className="mt-3 text-3xl font-black tracking-[-0.04em] text-slate-950">Start with popular Tour N Travel travel resources</h2>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href="/country/india" className="rounded-full bg-white px-5 py-3 font-bold text-slate-900 ring-1 ring-slate-200 hover:bg-emerald-50 hover:text-emerald-700">India travel apps</Link>
               <Link href="/india/taxi-apps" className="rounded-full bg-white px-5 py-3 font-bold text-slate-900 ring-1 ring-slate-200 hover:bg-emerald-50 hover:text-emerald-700">Best taxi apps in India</Link>
@@ -409,7 +409,7 @@ export default function Home() {
               <p className="font-black uppercase tracking-[.2em] text-violet-500">FAQ</p>
               <h2 className="mt-4 text-4xl font-black tracking-[-0.04em] md:text-5xl">Frequently Asked Questions</h2>
               <p className="mt-4 leading-8 text-slate-600">
-                Quick answers about Aliwvide travel apps, country guides, travel tools, the travel shop and other resources.
+                Quick answers about Tour N Travel travel apps, country guides, travel tools, the travel shop and other resources.
               </p>
             </div>
 
