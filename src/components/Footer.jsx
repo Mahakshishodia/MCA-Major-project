@@ -16,7 +16,7 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-4 text-center">
           <SiteLogo dark />
           <p className="max-w-2xl text-sm leading-6 text-slate-500">
-            Aliwvide helps tourists discover travel, taxi, maps, train, food delivery and shopping apps used by country.
+            Tour N Travel helps tourists discover travel, taxi, maps, train, food delivery and shopping apps used by country.
           </p>
         </div>
 
@@ -32,7 +32,7 @@ export default function Footer() {
           ))}
         </div>
         <div className="mt-6 text-center text-sm text-gray-500">
-          © 2026 Aliwvide. All rights reserved.
+          © 2026 Tour N Travel. All rights reserved.
         </div>
       </div>
     </footer>
