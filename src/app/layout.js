@@ -12,10 +12,10 @@ export const viewport = {
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
-  applicationName: "Aliwvide",
+  applicationName: "Tour N Travel",
   title: {
-    default: "Discover Travel Apps Used Around the World | Aliwvide",
-    template: "%s | Aliwvide"
+    default: "Discover Travel Apps Used Around the World | Tour N Travel",
+    template: "%s | Tour N Travel"
   },
   description:
     "Discover the best taxi apps, train apps, metro apps, food delivery apps and tourist travel apps used in India and around the world.",
@@ -29,12 +29,12 @@ export const metadata = {
     "travel apps by country",
     "cab booking apps India",
     "Delhi metro apps",
-    "Aliwvide"
+    "Tour N Travel"
   ],
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
-    title: "Aliwvide",
+    title: "Tour N Travel",
     statusBarStyle: "black-translucent"
   },
   icons: {
@@ -52,7 +52,7 @@ export const metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "Aliwvide",
+    siteName: "Tour N Travel",
     title: "Discover Travel Apps Used Around the World",
     description:
       "Compare transport, taxi, train, metro, maps, shopping, food delivery and grocery fast delivery apps used by tourists in India.",
@@ -62,7 +62,7 @@ export const metadata = {
         url: "/brand/aliwvide-og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Aliwvide travel apps by country logo"
+        alt: "Tour N Travel travel apps by country logo"
       }
     ]
   },
